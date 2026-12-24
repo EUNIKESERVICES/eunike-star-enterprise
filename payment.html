@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Make a Payment | EUNIKE STAR ENTERPRISE</title>
+  <meta name="description" content="Make a secure payment to EUNIKE STAR ENTERPRISE using Paystack.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://www.eunike-star-enterprise.app/payment.html">
+<meta property="og:site_name" content="EUNIKE STAR ENTERPRISE">
+<meta property="og:url" content="https://www.eunike-star-enterprise.app/payment.html">
+<meta property="og:locale" content="en_GH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Make a Payment | EUNIKE STAR ENTERPRISE">
+<meta name="twitter:description" content="Make a secure payment to EUNIKE STAR ENTERPRISE using Paystack.">
+</head>
+<body>
+<main>
+  <section class="page-hero"><div class="container"><span class="eyebrow">Secure checkout</span><h1>Make a payment.</h1><p>Pay an agreed invoice, deposit or order amount securely through Paystack.</p></div></section>
+  <section class="section"><div class="container payment-layout">
+    <div class="payment-intro"><span class="eyebrow">EUNIKE STAR ENTERPRISE</span><h2>Pay with confidence.</h2>
+      <p>Complete the form with the amount and details agreed with our team. You will be redirected to Paystack to complete payment using the available payment methods for your account.</p>
+      <ul class="check-list"><li>Secure payment hosted by Paystack</li><li>Payments processed in Ghana cedis (GHS)</li><li>Confirmation checked against Paystack before showing success</li></ul>
+      <div class="notice">Please confirm the amount with EUNIKE STAR ENTERPRISE before paying. This page is for invoice, deposit or order payments; it is not a live product-price catalogue.</div>
+    </div>
+    <div class="form-card">
+      <h3>Payment details</h3>
+      <form id="payment-form">
+        <div class="form-grid">
+          <div class="field full"><label for="payer-name">Full name *</label><input id="payer-name" name="name" autocomplete="name" required maxlength="100"></div>
+          <div class="field full"><label for="payer-email">Email address *</label><input id="payer-email" name="email" type="email" autocomplete="email" required maxlength="150"></div>
+          <div class="field"><label for="payer-phone">Phone number</label><input id="payer-phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
+          <div class="field"><label for="payment-amount">Amount (GHS) *</label><input id="payment-amount" name="amount" type="number" min="1" max="1000000" step="0.01" inputmode="decimal" placeholder="e.g. 250.00" required></div>
+          <div class="field full"><label for="payment-description">What is this payment for? *</label><input id="payment-description" name="description" maxlength="180" placeholder="e.g. Deposit for goat order / Invoice 001" required></div>
+          <div class="field full"><button class="btn btn-primary" id="pay-button" type="submit">Continue to secure Paystack checkout →</button><p class="form-note" id="payment-status" role="status">You will enter your payment details on Paystack's secure checkout page. Never share your Mobile Money PIN or OTP with anyone.</p></div>
+        </div>
+      </form>
+    </div>
+  </div></section>
+</main>
+<script src="config.js"></script><script src="app.js"></script><script src="payment.js"></script>
+</body></html>
